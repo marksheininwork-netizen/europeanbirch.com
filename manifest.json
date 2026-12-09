@@ -1,0 +1,9 @@
+{
+  "name": "European Birch Marketplace (Copy) (Copy) (Copy) (Copy)",
+  "short_name": "RPL International",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "icons": [{ "src": "/images/c85287572_logo.png", "type": "image/png", "sizes": "any" }]
+}

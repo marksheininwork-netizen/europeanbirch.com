@@ -1,0 +1,8 @@
+[
+  {"file": "images/8ac867f3b_IMG_0115.png", "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/693b40f636e30d6ce2275ec2/8ac867f3b_IMG_0115.png", "used_on": ["/", "/Home", "/AboutUs", "/Plywood", "/Partners"], "role": "top banner background"},
+  {"file": "images/c87764591_IMG_0116.png", "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/693b40f636e30d6ce2275ec2/c87764591_IMG_0116.png", "used_on": ["/", "/Home"], "role": "Plywood Boards image"},
+  {"file": "images/01bd8ec18_image.png", "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/693b5fbe58fa97ea5c5f12b5/01bd8ec18_image.png", "used_on": ["/AboutUs"], "role": "Stacks Of Plywood image"},
+  {"file": "images/d1c752ea2_IMG_0117.png", "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/693b40f636e30d6ce2275ec2/d1c752ea2_IMG_0117.png", "used_on": ["/Plywood"], "role": "Logs in a Machine image"},
+  {"file": "images/c85287572_logo.png", "source": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/693b40f636e30d6ce2275ec2/c85287572_logo.png", "used_on": ["all pages"], "role": "favicon and social share image"},
+  {"file": "images/unsplash-photo-1558618666-fcd25c85cd64.jpg", "source": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80", "used_on": ["/", "/Home", "/Contact"], "role": "contact section background (Unsplash stock photo, Unsplash License)"}
+]

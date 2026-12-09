@@ -1,0 +1,13 @@
+{
+  "name": "europeanbirch.com",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static rebuild of europeanbirch.com (RPL International), migrated off Base44.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/site.css --minify",
+    "serve": "npx serve . -l 4173"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
+  }
+}
