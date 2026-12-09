@@ -36,20 +36,20 @@ button labels, alt text and placeholders. Routes were checked on a local server.
 
 | Page | Route | Text | Title and meta | Links | Form | Images | Layout screenshots | Overall |
 |---|---|---|---|---|---|---|---|---|
-| `/` | pass | pass (55/55) | pass | pass | pass (same alert) | not verified | not verified | not verified |
-| `/Home` | pass | pass (55/55) | pass | pass | pass (same alert) | not verified | not verified | not verified |
-| `/AboutUs` | pass | pass (25/25) | pass | pass | n/a | not verified | not verified | not verified |
-| `/Plywood` | pass | pass (27/27) | pass | pass | n/a | not verified | not verified | not verified |
-| `/Partners` | pass | pass | pass | pass | n/a | not verified | not verified | not verified |
-| `/Contact` | pass | pass (45/45) | pass | pass | pass (same alert) | not verified | not verified | not verified |
+| `/` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | not verified | not verified |
+| `/Home` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | not verified | not verified |
+| `/AboutUs` | pass | pass (25/25) | pass | pass | n/a | pass | not verified | not verified |
+| `/Plywood` | pass | pass (27/27) | pass | pass | n/a | pass | not verified | not verified |
+| `/Partners` | pass | pass | pass | pass | n/a | pass | not verified | not verified |
+| `/Contact` | pass | pass (45/45) | pass | pass | pass (same alert) | pass | not verified | not verified |
 
-Pages passing every check: **0 of 6**. All text, titles, links and forms match; images and screenshots are still open.
+Pages passing every check: **0 of 6**. Text, titles, links, forms and images match on all 6; only side-by-side layout screenshots are still open.
+
+Images: all 6 were copied byte for byte from the original hosts on 2026-12-09 by the Fetch original images workflow. Checksums are in `images/SHA256SUMS`, and every image path used on a page exists in the repo.
 
 ## Open issues
 
-1. **Images not yet in the repo.** The build machine could not reach Base44's media host or Unsplash, so the
-   6 image files could not be downloaded. Every page already points at the right local file in `images/`.
-   Run the **Fetch original images** workflow (Actions tab) to copy them in byte for byte.
+1. **Images:** resolved 2026-12-09 (see above). Note: the original "logo.png" file is really a JPEG; it is kept as is.
 2. **Layout screenshots not taken.** No browser was available on the build machine, and no preview is deployed yet.
    Needs side-by-side screenshots at 390px and 1440px once a preview exists.
 3. **Page titles say "European Birch Marketplace (Copy) (Copy) (Copy) (Copy)".** This is on the live site and
