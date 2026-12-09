@@ -43,15 +43,21 @@ button labels, alt text and placeholders. Routes were checked on a local server.
 | `/Partners` | pass | pass | pass | pass | n/a | pass | not verified | not verified |
 | `/Contact` | pass | pass (45/45) | pass | pass | pass (same alert) | pass | not verified | not verified |
 
-Pages passing every check: **0 of 6**. Text, titles, links, forms and images match on all 6; only side-by-side layout screenshots are still open.
+Pages passing every check: **0 of 6**. Text, titles, links, forms and images match on all 6; only the side-by-side layout look is still open (preview is up for it).
 
 Images: all 6 were copied byte for byte from the original hosts on 2026-12-09 by the Fetch original images workflow. Checksums are in `images/SHA256SUMS`, and every image path used on a page exists in the repo.
 
 ## Open issues
 
 1. **Images:** resolved 2026-12-09 (see above). Note: the original "logo.png" file is really a JPEG; it is kept as is.
-2. **Layout screenshots not taken.** No browser was available on the build machine, and no preview is deployed yet.
-   Needs side-by-side screenshots at 390px and 1440px once a preview exists.
+2. **Layout screenshots not taken yet.** A private preview went up on 2026-12-09 as a claude.ai page
+   ("European Birch site preview", visible only to the owner). It is the same pages with relative links,
+   and the form shows its thank-you text on the page instead of a browser alert, because the preview frame
+   blocks alerts. No browser was available on the build machine, so the side-by-side check at 390px and
+   1440px is for the owner to do in that preview. Checked instead on 2026-12-09: every page keeps the live
+   site's rendered markup and class names, and all 146 classes have a rule in `assets/site.css`, apart from
+   the `lucide` marker classes (no styles on the live site either) and three `[&_svg]` button helpers that
+   do nothing here because those buttons hold no icon.
 3. **Page titles say "European Birch Marketplace (Copy) (Copy) (Copy) (Copy)".** This is on the live site and
    was kept for an exact copy. It looks like a leftover from duplicating the app in Base44; fix it only with the owner's OK.
 4. **Contact forms send nothing** (see Forms above).
