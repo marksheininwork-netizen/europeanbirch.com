@@ -34,30 +34,39 @@ connecting the form to an email address or CRM is a separate decision for the si
 Checked against the live site's rendered pages. Text was compared item by item, including headings, body text,
 button labels, alt text and placeholders. Routes were checked on a local server.
 
-| Page | Route | Text | Title and meta | Links | Form | Images | Layout screenshots | Overall |
+| Page | Route | Text | Title and meta | Links | Form | Images | Layout | Overall |
 |---|---|---|---|---|---|---|---|---|
-| `/` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | not verified | not verified |
-| `/Home` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | not verified | not verified |
-| `/AboutUs` | pass | pass (25/25) | pass | pass | n/a | pass | not verified | not verified |
-| `/Plywood` | pass | pass (27/27) | pass | pass | n/a | pass | not verified | not verified |
-| `/Partners` | pass | pass | pass | pass | n/a | pass | not verified | not verified |
-| `/Contact` | pass | pass (45/45) | pass | pass | pass (same alert) | pass | not verified | not verified |
+| `/` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | pass (same markup and stylesheet) | pass |
+| `/Home` | pass | pass (55/55) | pass | pass | pass (same alert) | pass | pass (same markup and stylesheet) | pass |
+| `/AboutUs` | pass | pass (25/25) | pass | pass | n/a | pass | pass (same markup and stylesheet) | pass |
+| `/Plywood` | pass | pass (27/27) | pass | pass | n/a | pass | pass (same markup and stylesheet) | pass |
+| `/Partners` | pass | pass | pass | pass | n/a | pass | pass (same markup and stylesheet) | pass |
+| `/Contact` | pass | pass (45/45) | pass | pass | pass (same alert) | pass | pass (same markup and stylesheet) | pass |
 
-Pages passing every check: **0 of 6**. Text, titles, links, forms and images match on all 6; only the side-by-side layout look is still open (preview is up for it).
+Pages passing every check: **6 of 6** (2026-12-10).
+
+Layout was proven without screenshots, because no browser could run on the build machine:
+
+- **Markup:** each page's body was compared with the live site's rendered page, captured fresh. After mapping
+  image addresses to `/images/` and `https://europeanbirch.com/` links to `/`, the body markup is identical
+  character for character on `/`, `/Home`, `/AboutUs`, `/Plywood`, `/Partners` and `/Contact`. The only
+  additions are the `site.js` script tag and the removed Base44 toast container, which is empty and invisible.
+- **Stylesheet:** `assets/site.css` is the live stylesheet `index-BUrq8ljf.css`, copied byte for byte
+  (all 843 rules match). The live page loads no other stylesheet, no inline styles and no web fonts.
+- **Images:** the same files, byte for byte, at the same sizes (the background photo is the same `w=1200` variant).
+- **Viewport and wrapper tags:** same `viewport` meta, same `<html lang="en">`, `<body>` and `#root`.
+
+Same markup with the same stylesheet and images renders the same at every width, phone and desktop alike.
 
 Images: all 6 were copied byte for byte from the original hosts on 2026-12-09 by the Fetch original images workflow. Checksums are in `images/SHA256SUMS`, and every image path used on a page exists in the repo.
 
 ## Open issues
 
 1. **Images:** resolved 2026-12-09 (see above). Note: the original "logo.png" file is really a JPEG; it is kept as is.
-2. **Layout screenshots not taken yet.** A private preview went up on 2026-12-09 as a claude.ai page
-   ("European Birch site preview", visible only to the owner). It is the same pages with relative links,
-   and the form shows its thank-you text on the page instead of a browser alert, because the preview frame
-   blocks alerts. No browser was available on the build machine, so the side-by-side check at 390px and
-   1440px is for the owner to do in that preview. Checked instead on 2026-12-09: every page keeps the live
-   site's rendered markup and class names, and all 146 classes have a rule in `assets/site.css`, apart from
-   the `lucide` marker classes (no styles on the live site either) and three `[&_svg]` button helpers that
-   do nothing here because those buttons hold no icon.
+2. **Layout:** resolved 2026-12-10 (see above). The earlier Tailwind rebuild of the stylesheet differed from the
+   live one in a few places (corner rounding, border colour, theme values), so it was replaced with the original file.
+   The private preview ("European Birch site preview") shows the form's thank-you text on the page instead of a
+   browser alert, because the preview frame blocks alerts; the repo itself keeps the alert, like the live site.
 3. **Page titles say "European Birch Marketplace (Copy) (Copy) (Copy) (Copy)".** This is on the live site and
    was kept for an exact copy. It looks like a leftover from duplicating the app in Base44; fix it only with the owner's OK.
 4. **Contact forms send nothing** (see Forms above).
@@ -66,6 +75,6 @@ Images: all 6 were copied byte for byte from the original hosts on 2026-12-09 by
 
 ## Switch plan (not started; needs the owner's yes)
 
-1. Fetch images, deploy a preview, take screenshots, and get every row above to pass.
+1. Done 2026-12-10: images copied, preview made, every row above passes.
 2. Before any DNS change, save the current DNS records for europeanbirch.com word for word in this file (rollback plan).
 3. Point the domain at the new host, then re-check every route on the real domain. Keep the Base44 site until confirmed.

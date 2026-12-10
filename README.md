@@ -1,7 +1,7 @@
 # europeanbirch.com
 
 Static rebuild of **europeanbirch.com** (RPL International), moved off Base44.
-Plain HTML pages with Tailwind CSS. No builder runtime, sign-in, database or tracking scripts.
+Plain HTML pages with the original stylesheet. No builder runtime, sign-in, database or tracking scripts.
 
 ## Pages
 
@@ -25,12 +25,10 @@ If `images/` is empty, run the **Fetch original images** workflow in the Actions
 
 ## Styles
 
-```
-npm install
-npm run build:css
-```
-
-`src/input.css` and `tailwind.config.js` build `assets/site.css`. Rebuild after changing any class in the HTML.
+`assets/site.css` is the live site's own stylesheet, copied byte for byte (SHA-256
+`53e55d207943f470619d998d42e9d9d5da25603cbac9cf1470f47f16d119b525`). The pages keep the live site's
+markup and class names, so this file styles them exactly as before. Do not regenerate it with a
+different Tailwind setup, or the look will drift.
 
 ## Preview locally
 
