@@ -23,7 +23,7 @@ kit.CONFIG.update({
     "footer_about": "The established importer of European Birch plywood in the United States, since 1969.",
     "footer_cols": [("Pages", [("Home", "/"), ("About Us", "/AboutUs"), ("Plywood", "/Plywood"), ("Partners", "/Partners"), ("Contact", "/Contact")])],
     "footer_note": "", "foot_big": "European Birch",
-    "home_title": "RPL International | The Established Importer of European Birch Plywood",
+    "home_title": "European Birch Marketplace", "title_name": "European Birch Marketplace",
     "theme_css": """:root{--ink:#1f2a22;--ink-2:#2a382e;--ink-3:#3a4b3f;--paper:#f6f3ec;--paper-2:#ece6da;--line:#ddd5c5;
 --accent:#b8873b;--accent-ink:#7f5a1f;--accent-soft:#f3e7d1;--accent-light:#e6c58c;--sea:#5b7a63;--glow:rgba(184,135,59,.3)}
 .rpl-mark{display:flex;flex-direction:column;line-height:1.05;color:var(--ink)}
