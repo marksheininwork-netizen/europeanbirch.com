@@ -25,10 +25,18 @@ kit.CONFIG.update({
     "footer_note": "", "foot_big": "European Birch",
     "home_title": "RPL International | The Established Importer of European Birch Plywood",
     "theme_css": """:root{--ink:#1f2a22;--ink-2:#2a382e;--ink-3:#3a4b3f;--paper:#f6f3ec;--paper-2:#ece6da;--line:#ddd5c5;
---accent:#b8873b;--accent-ink:#7f5a1f;--accent-soft:#f3e7d1;--accent-light:#e6c58c;--sea:#5b7a63;--glow:rgba(184,135,59,.3)}""",
+--accent:#b8873b;--accent-ink:#7f5a1f;--accent-soft:#f3e7d1;--accent-light:#e6c58c;--sea:#5b7a63;--glow:rgba(184,135,59,.3)}
+.rpl-mark{display:flex;flex-direction:column;line-height:1.05;color:var(--ink)}
+.rpl-mark b{font-size:1.55rem;font-weight:700;letter-spacing:.01em}
+.rpl-mark small{font-size:.8rem;letter-spacing:.06em;opacity:.75;margin-top:.15rem}
+.site-footer .rpl-mark{color:#fff}""",
 })
 kit.setup(sys.argv)
-kit.CONFIG["logo_html"] = f'<img class="logo" src="{u("/img/logo-mark.png")}" alt="">'
+# The original header logo: the gold atom emblem (an inline SVG on the original, saved as img/rpl-logo.svg)
+# with "RPL" over "International". The leaf picture is only the original's favicon.
+kit.CONFIG["brand_text"] = False
+kit.CONFIG["logo_html"] = (f'<img class="logo wide" src="{u("/img/rpl-logo.svg")}" alt="">'
+                           '<span class="rpl-mark"><b>RPL</b><small>International</small></span>')
 
 CONTACT_INFO = f'''<div class="contact-list">
   <div class="contact-item"><span class="ic">{icon("phone")}</span><div><b>Phone Number</b><a href="tel:+18008456001">(800) 845-6001</a></div></div>
