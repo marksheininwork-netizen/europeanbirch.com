@@ -1,0 +1,6 @@
+:root{--ink:#1f2a22;--ink-2:#2a382e;--ink-3:#3a4b3f;--paper:#f6f3ec;--paper-2:#ece6da;--line:#ddd5c5;
+--accent:#b8873b;--accent-ink:#7f5a1f;--accent-soft:#f3e7d1;--accent-light:#e6c58c;--sea:#5b7a63;--glow:rgba(184,135,59,.3)}
+.rpl-mark{display:flex;flex-direction:column;line-height:1.05;color:var(--ink)}
+.rpl-mark b{font-size:1.55rem;font-weight:700;letter-spacing:.01em}
+.rpl-mark small{font-size:.8rem;letter-spacing:.06em;opacity:.75;margin-top:.15rem}
+.site-footer .rpl-mark{color:#fff}
