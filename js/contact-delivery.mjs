@@ -45,7 +45,7 @@ export function mountContact(form, config, deps) {
     const id = (deps.uuid ?? (() => crypto.randomUUID()))();
     try {
       const values = new FormData(form);
-      if (contactPayload(values, id, '').message.length > 5000) {
+      if (contactPayload(values, id, '').message.length > 3000) {
         status.textContent = 'Please shorten the message, then try again.';
         return;
       }
