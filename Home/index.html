@@ -61,15 +61,20 @@
   <div class="contact-item"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></span><div><b>Serving Customers Nationwide</b></div></div>
 </div></div>
   <div class="rv"><div class="form-card"><div class="form-body"><h3 style="font-size:1.6rem">Send Us a Message</h3>
-  <form id="contact-form" novalidate>
+  <form id="contact-form" data-wholewren-contact method="post" novalidate aria-describedby="wholewren-contact-disclosure">
     <div class="row2"><div class="field"><label for="f-first">First Name <i>*</i></label><input id="f-first" name="first" placeholder="First Name" required autocomplete="given-name"></div>
     <div class="field"><label for="f-last">Last Name <i>*</i></label><input id="f-last" name="last" placeholder="Last Name" required autocomplete="family-name"></div></div>
     <div class="row2"><div class="field"><label for="f-email">Email <i>*</i></label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
     <div class="field"><label for="f-phone">Phone Number <i>*</i></label><input id="f-phone" name="phone" type="tel" required autocomplete="tel"></div></div>
     <div class="field"><label for="f-comments">Comments <i>*</i></label><textarea id="f-comments" name="comments" required></textarea></div>
     <div class="field"><label for="f-client">Client number</label><input id="f-client" name="client"></div>
-    <button class="btn" type="submit">Submit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
-  <p class="form-note" data-contact-state role="status"></p><p class="form-note" data-contact-fallback hidden>Online delivery is unavailable. Please <a href="tel:+18008456001">call (800) 845-6001</a> instead.</p></form></div></div></div></div></section>
+    <p class="form-note" id="wholewren-contact-disclosure">This form is on a website copy and goes to Wholewren’s work inbox. To contact the original business directly, use the phone or email listed on this page. Please don’t include sensitive information.</p>
+  <div class="field"><label style="display:flex;align-items:flex-start;gap:.65rem"><input type="checkbox" name="contact_permission" value="yes" required style="width:auto;flex:0 0 auto;margin-top:.3em"><span>I agree that Wholewren may use these details to respond to my enquiry.</span></label></div>
+  <div hidden><label>Leave this field blank<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+  <div data-wholewren-challenge></div>
+  <p class="form-note" data-wholewren-status role="status" aria-live="polite" aria-atomic="true"></p>
+<button class="btn" type="submit" disabled>Submit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+  <p class="form-note" data-contact-fallback hidden>Online delivery is unavailable. Please <a href="tel:+18008456001">call (800) 845-6001</a> instead.</p><noscript><p class="form-note">To get in touch without JavaScript, use the direct contact details listed on the site.</p></noscript></form></div></div></div></div></section>
 <section class="section tight"><div class="wrap"><div class="cta rv"><div><h2>Are you looking for wholesale plywood products?</h2><p>Contact us in Henderson, NV for all plywood sizes and styles. Such as, European Birch Plywood, Baltic Birch Plywood and more!</p></div><div class="btn-row"><a class="btn" href="tel:+18008456001">Call (800) 845-6001 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a><a class="btn ghost" href="/europeanbirch.com/Contact">Contact </a></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
@@ -89,5 +94,7 @@
   <div class="opt"><span>Stop animations</span><button class="toggle" data-opt="motion">On/Off</button></div>
   <button class="reset" type="button">Reset all settings</button></div>
 <script src="/europeanbirch.com/js/site.js?v=contact-state-1" defer></script>
+<script src="../wholewren-copy-contact.js?v=live-20261220" defer></script>
+<script src="../contact-backend-check.js" defer></script>
 </body>
 </html>
