@@ -4,7 +4,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var BASE = document.documentElement.getAttribute("data-base") || "";
-  var EMAIL = document.documentElement.getAttribute("data-email") || "";
+  var EMAIL = (document.documentElement.getAttribute("data-email") || "").trim();
 
   // ---------------------------------------------------------------- desktop menus
   var openBtn = null;
@@ -91,13 +91,20 @@
   if (contact) contact.addEventListener("submit", function (e) {
     e.preventDefault();
     if (!contact.reportValidity()) return;
-    // Every named field goes into the email, labelled by its <label>. With no address set, nothing is sent.
+    var state = $("[data-contact-state]", contact), fallback = $("[data-contact-fallback]", contact);
+    if (!EMAIL) {
+      state.textContent = "Your message was not sent.";
+      fallback.hidden = false;
+      return;
+    }
+    // Every named field goes into the email, labelled by its label.
     var lines = Array.prototype.map.call(contact.querySelectorAll("[name]"), function (el) {
       var lab = el.id && contact.querySelector('label[for="' + el.id + '"]');
       return [lab ? lab.textContent.replace("*", "").trim() : el.name, el.value.trim()];
     });
-    if (EMAIL) mailto(val(contact, "subject") || "Website enquiry", lines);
-    contact.closest(".form-card").classList.add("sent");
+    state.textContent = "Send the draft in your email app to finish. Nothing was sent by this website.";
+    fallback.hidden = true;
+    mailto(val(contact, "subject") || "Website enquiry", lines);
   });
 
   var quote = $("#quote-form");
