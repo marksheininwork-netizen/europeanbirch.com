@@ -4,3 +4,7 @@
 .rpl-mark b{font-size:1.55rem;font-weight:700;letter-spacing:.01em}
 .rpl-mark small{font-size:.8rem;letter-spacing:.06em;opacity:.75;margin-top:.15rem}
 .site-footer .rpl-mark{color:#fff}
+/* Match the live RPL mark and case; keep the redesign typography and navigation. */
+.site-header .brand img.logo.wide,.drawer-top .brand img.logo.wide{width:3rem;height:3rem;object-fit:contain;object-position:center}
+.brand .rpl-mark small{text-transform:none;letter-spacing:.075em}
+@media (max-width:42rem){.site-header .brand img.logo.wide,.drawer-top .brand img.logo.wide{width:2.6rem;height:2.6rem}}
