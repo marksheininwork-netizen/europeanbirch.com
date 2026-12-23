@@ -146,7 +146,7 @@
       var lab = el.id && contact.querySelector('label[for="' + el.id + '"]');
       return [lab ? lab.textContent.replace("*", "").trim() : el.name, el.value.trim()];
     });
-    state.textContent = "Send the draft in your email app to finish. Nothing was sent by this website.";
+    state.textContent = "Send the pre-filled message in your email app to finish. Nothing was sent by this website.";
     fallback.hidden = true;
     mailto(val(contact, "subject") || "Website enquiry", lines);
   });
